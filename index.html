@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Pasham Renuka, B.Tech CSE student and aspiring Full Stack Developer." />
+    <title>Pasham Renuka | Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Go to home">PR<span>.</span></a>
+        <button id="menuToggle" class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div id="navLinks" class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#certifications">Certificates</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle color theme">☼</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero container">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Pasham <span>Renuka</span></h1>
+          <p class="role"><span id="typedRole"></span></p>
+          <p class="intro">B.Tech Computer Science and Engineering student at MITS, Madanapalle, passionate about building useful, accessible web experiences.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View my work</a>
+            <a class="button secondary" href="resume.pdf" target="_blank" rel="noopener">View resume</a>
+          </div>
+        </div>
+        <div class="profile-card reveal">
+          <div class="profile-ring">
+            <img src="profile.jpg" alt="Pasham Renuka" />
+          </div>
+          <p>Open to opportunities</p>
+        </div>
+      </section>
+
+      <section id="about" class="section container reveal">
+        <p class="section-label">01 / About</p>
+        <h2>Turning ideas into <span>working products.</span></h2>
+        <p class="section-copy">I enjoy learning modern technologies and applying them to practical projects. My interests include full-stack development, responsive interfaces, and writing maintainable code.</p>
+      </section>
+
+      <section id="skills" class="section container reveal">
+        <p class="section-label">02 / Skills</p>
+        <h2>Technical <span>toolkit</span></h2>
+        <div class="skills-grid">
+          <article class="skill-card"><strong>C</strong><p>Programming fundamentals</p></article>
+          <article class="skill-card"><strong>Java</strong><p>Object-oriented programming</p></article>
+          <article class="skill-card"><strong>Python</strong><p>Problem solving and scripting</p></article>
+          <article class="skill-card"><strong>HTML &amp; CSS</strong><p>Responsive web design</p></article>
+          <article class="skill-card"><strong>JavaScript</strong><p>Interactive interfaces</p></article>
+          <article class="skill-card"><strong>Git &amp; GitHub</strong><p>Version control</p></article>
+        </div>
+      </section>
+
+      <section id="projects" class="section container reveal">
+        <p class="section-label">03 / Projects</p>
+        <h2>Featured <span>projects</span></h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-number">01</div>
+            <h3>Portfolio Website</h3>
+            <p>A responsive personal portfolio built with semantic HTML, modern CSS, and JavaScript.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-number">02</div>
+            <h3>Academic Project</h3>
+            <p>A practical software project developed to apply programming concepts and solve a real use case.</p>
+            <div class="tags"><span>Programming</span><span>Problem Solving</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="section container reveal">
+        <p class="section-label">04 / Education</p>
+        <h2>Academic <span>journey</span></h2>
+        <div class="timeline">
+          <article><time>2022 - 2026</time><h3>B.Tech — Computer Science and Engineering</h3><p>Madanapalle Institute of Technology and Science</p></article>
+          <article><time>Intermediate</time><h3>Intermediate Education</h3><p>Add your college and result here</p></article>
+          <article><time>School</time><h3>Secondary Education</h3><p>Add your school and result here</p></article>
+        </div>
+      </section>
+
+      <section id="certifications" class="section container reveal">
+        <p class="section-label">05 / Certifications</p>
+        <h2>Certificates &amp; <span>learning</span></h2>
+        <div class="certificate-grid">
+          <a href="certificate1.pdf" target="_blank" rel="noopener">Certificate 1 <span>View PDF ↗</span></a>
+          <a href="certificate2.pdf" target="_blank" rel="noopener">Certificate 2 <span>View PDF ↗</span></a>
+          <a href="certificate3.pdf" target="_blank" rel="noopener">Certificate 3 <span>View PDF ↗</span></a>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact container reveal">
+        <p class="section-label">06 / Contact</p>
+        <h2>Let's work <span>together.</span></h2>
+        <div class="contact-layout">
+          <div>
+            <p>Have an opportunity or a project in mind? Send me a message.</p>
+            <a class="email-link" href="mailto:renukapasham412005@gmail.com">renukapasham412005@gmail.com</a>
+            <a class="linkedin-link" href="https://www.linkedin.com/in/pasham-renuka-royal-98479a320" target="_blank" rel="noopener">LinkedIn profile ↗</a>
+          </div>
+          <form id="contactForm">
+            <label>Name<input type="text" name="name" autocomplete="name" required /></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required /></label>
+            <label>Subject<input type="text" name="subject" required /></label>
+            <label>Message<textarea name="message" rows="5" required></textarea></label>
+            <button class="button primary" type="submit">Send message</button>
+            <p id="formNote" class="form-note" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container"><p>© <span id="year"></span> Pasham Renuka</p><a href="#home">Back to top ↑</a></div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
